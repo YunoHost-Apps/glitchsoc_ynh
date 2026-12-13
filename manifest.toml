@@ -7,7 +7,7 @@ name = "Glitch-Soc"
 description.en = "Libre and federated social network, fork of Mastodon"
 description.fr = "Réseau social libre et fédéré, scission de Mastodon"
 
-version = "2026.11.27~ynh1"
+version = "2026.12.13~ynh1"
 
 maintainers = []
 
@@ -50,8 +50,8 @@ ram.runtime = "500M"
 [resources]
     [resources.sources]
         [resources.sources.main]
-        url = "https://github.com/glitch-soc/mastodon/archive/0b7331bc824af1a235468ade43b385314902c5ef.tar.gz"
-        sha256 = "6cf2560f392dde25c293aee895884a0b4c485679a48617638e7e92fa0a1b5dc5"
+        url = "https://github.com/glitch-soc/mastodon/archive/d72b9c9cc64b60cf0a4c8368d011bb5e2f120704.tar.gz"
+        sha256 = "05d340bd9edcdd17adefa67e5eb8d0d112c04e1a58c79b9bbc1e2360cfd4b235"
 
         autoupdate.strategy = "latest_github_commit"
 
