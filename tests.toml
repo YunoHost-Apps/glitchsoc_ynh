@@ -20,6 +20,7 @@ test_format = 1.0
     # -------------------------------
     # Commits to test upgrade from
     # -------------------------------
+    test_upgrade_from.1999636629deba0089c399fac1df643b0e65c3db.name = "2026.11.23"
 
     #[default.test_upgrade_from.c965f14cf660fd5c48c7b191c054a1177f42fbf4]
     #name = "Last packaging v1 version"
